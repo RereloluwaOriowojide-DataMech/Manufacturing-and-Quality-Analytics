@@ -1,0 +1,5 @@
+Product_ID,SKU_Code,Part_Name,Material,Std_Cycle_Sec,Unit_Scrap_Cost_USD
+P01,SHF-101,Drive Shaft,Steel-4140,45,18.5
+P02,SHF-102,Pinion Shaft,Al-6061,32,9.0
+P03,HSG-201,Pump Housing,Al-6061,55,14.0
+P04,HSG-202,Valve Body,Steel-4140,68,24.0

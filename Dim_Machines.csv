@@ -1,0 +1,7 @@
+Machine_ID,Machine_Name,Line_ID,Brand,Install_Year
+M01,CNC-01,L1,Haas VF-2,2021
+M02,CNC-02,L1,Haas VF-2,2018
+M03,CNC-03,L1,Mazak VCN,2022
+M04,CNC-04,L2,Mazak VCN,2019
+M05,CNC-05,L2,DMG Mori,2023
+M06,CNC-06,L2,DMG Mori,2022
